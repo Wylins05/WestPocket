@@ -23,7 +23,7 @@ WestPocket is a light tech pack built by cost-benefit: anything heavy that deliv
 
 The first version had 104 hand-holding quests in Portuguese, from day one to endgame Draconic Evolution. Testing on a real device exposed inconsistencies everywhere: quests that would not complete, positioning, naming, rewards — every fix opened another.
 
-The call was to remove all quests (and the four mods that existed only for them) instead of shipping a broken differentiator. The pack repositioned as light tech with free-form learning, got lighter, and the quest history stayed preserved outside the zip. Knowing when to cut your favorite idea is part of the project.
+The call was to remove all quests (and the four mods that existed only for them) instead of shipping a broken differentiator. The pack repositioned as light tech with free-form learning, got lighter. Knowing when to cut your favorite idea is part of the project.
 
 ## Design decisions
 
@@ -36,7 +36,7 @@ The call was to remove all quests (and the four mods that existed only for them)
 
 ## Tested on real hardware
 
-Tested on a Snapdragon 480+ phone with 4 GB RAM across many versions: clean boot at **1,304 MB RAM allocated**, no crash, no OS kill, around **30 stable FPS** on the NeoForge base. Device logs were read every version to confirm loading, keybinds and clean world saving. Player-facing instructions follow what actually happens on the device — including discovering that the MJLauncher layout file must physically sit in the launcher's `controlmap` folder for loading to work.
+Tested on a Snapdragon 480+ phone with 4 GB RAM across many versions: clean boot at **1,304 MB RAM allocated**, no crash, no OS kill, around **30 stable FPS** on the NeoForge base.
 
 ## My role
 
