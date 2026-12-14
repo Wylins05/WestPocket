@@ -36,7 +36,7 @@ The call was to remove all quests (and the four mods that existed only for them)
 
 ## Tested on real hardware
 
-Tested on an entry-level Android phone across many versions: clean boot at **1,304 MB RAM allocated**, no crash, no OS kill, around **30 stable FPS** on the NeoForge base. Device logs were read every version to confirm loading, keybinds and clean world saving. Player-facing instructions follow what actually happens on the device — including discovering that the MJLauncher layout file must physically sit in the launcher's `controlmap` folder for loading to work.
+Tested on a Snapdragon 480+ phone with 4 GB RAM across many versions: clean boot at **1,304 MB RAM allocated**, no crash, no OS kill, around **30 stable FPS** on the NeoForge base. Device logs were read every version to confirm loading, keybinds and clean world saving. Player-facing instructions follow what actually happens on the device — including discovering that the MJLauncher layout file must physically sit in the launcher's `controlmap` folder for loading to work.
 
 ## My role
 
