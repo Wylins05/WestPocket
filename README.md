@@ -21,7 +21,7 @@ WestPocket is a light tech pack built by cost-benefit: anything heavy that deliv
 
 ## Super Quests
 
-Version 1.1 adds 20 free pillars in 4 chapters — First Steps, Main Mods, Secondary Mods and End Game — with strong rewards and no locked progression. Pick any pillar, in any order: the pack stays free-form, the quests are just a map.
+Super Quests: 20 free pillars in 4 chapters — First Steps, Main Mods, Secondary Mods and End Game — with strong rewards and no locked progression. Pick any pillar, in any order: the pack stays free-form, the quests are just a map.
 
 ## Design decisions
 
