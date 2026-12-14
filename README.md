@@ -44,11 +44,9 @@ Directed by me, built with AI assistance (Muse). I defined the problem, the audi
 
 Knowing how to direct an AI — define the problem, give the right context, notice when an answer looks pretty but is wrong, keep the final decision — is part of what this project demonstrates.
 
-## Timeline
+## Controls
 
-- 2026-12-11 — Project started; Forge prototype, quest system built, renamed WestPocket, logo created, migrated to NeoForge 1.21.1.
-- 2026-12-12 — All quests removed after device testing; Advanced XRay restored; v1.0 submitted to CurseForge (46 mods).
-- 2026-12-13 — Approved and published on CurseForge. v1.0.1 tested on device and accepted the same day (50 mods, official Lithium replacing Radium).
+Optional MJLauncher button layout (`wpc.json`) is included in the pack. To use it: copy `wpc.json` from the instance `westpocket` folder into the MJLauncher `controlmap` folder first — loading alone does not work if the file is not there — then go to Settings > Control customization > Edit custom controls > gear > Load and select `wpc.json`. On a different screen size, drag buttons in the editor to adjust. On PC, nothing to install: default keybinds of the important mods are kept as-is.
 
 ## License
 
