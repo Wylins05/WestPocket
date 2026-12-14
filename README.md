@@ -33,7 +33,6 @@ The call was to remove all quests (and the four mods that existed only for them)
 - **Base migration before publishing:** born on Forge 1.20.1, migrated to NeoForge 1.21.1 with the same mods. Less raw FPS, much more stability on device.
 - **Advanced XRay included, clearly labeled** for singleplayer learning (X toggles, Shift+X configures).
 - **Default keybinds of important mods are never changed.** Players learn them from tutorials; conflicts are resolved on the less important side.
-- **Every revision bumps the version number.** Reusing a number breaks things on the test device.
 
 ## Tested on real hardware
 
