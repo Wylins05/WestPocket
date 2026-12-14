@@ -13,17 +13,15 @@ Tech mods like AE2, RFTools and Draconic Evolution are heavy and poorly explaine
 
 WestPocket is a light tech pack built by cost-benefit: anything heavy that delivers little was left out.
 
-- **50 mods** (v1.0.1), core mods: **Applied Energistics 2**, **RFTools**, **Draconic Evolution** and **Productive Bees**, plus Easy Villagers.
-- Free-form learning with the AE2 guide, JEI and Better Search — no quest book.
+- **54 mods** (v1.1), core mods: **Applied Energistics 2**, **RFTools**, **Draconic Evolution** and **Productive Bees**, plus Easy Villagers.
+- Free-form learning with the AE2 guide, JEI and Better Search, plus Super Quests as a free map of pillars.
 - Performance stack tuned for weak hardware: Embeddium, Lithium, FerriteCore, ModernFix, BadOptimizations, Entity Culling and friends. Render distance 2 by default; raise it if your device can.
 - Optional MJLauncher button layout (`wpc.json`) included in the pack, with manual import instructions.
 - Bilingual CurseForge page (English first, full Portuguese), MIT license for my curation/configs/layout, third-party launcher distribution allowed — because that search is where weak-device players actually are.
 
-## What went wrong: the quests
+## Super Quests
 
-The first version had 104 hand-holding quests in Portuguese, from day one to endgame Draconic Evolution. Testing on a real device exposed inconsistencies everywhere: quests that would not complete, positioning, naming, rewards — every fix opened another.
-
-The call was to remove all quests (and the four mods that existed only for them) instead of shipping a broken differentiator. The pack repositioned as light tech with free-form learning, got lighter. Knowing when to cut your favorite idea is part of the project.
+Version 1.1 adds 20 free pillars in 4 chapters — First Steps, Main Mods, Secondary Mods and End Game — with strong rewards and no locked progression. Pick any pillar, in any order: the pack stays free-form, the quests are just a map.
 
 ## Design decisions
 
