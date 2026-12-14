@@ -38,7 +38,7 @@ Tested on a Snapdragon 480+ phone with 4 GB RAM across many versions: clean boot
 
 ## My role
 
-Directed by me, built with AI assistance (Muse). I defined the problem, the audience and what I wanted to learn; decided the cuts, the memory cost-benefit criterion and the tone of the texts; tested on my own device and sent back whatever did not work — including cutting the entire quest system on the eve of publishing. The AI assembled, configured, wrote and ran boot tests under my direction and review.
+Directed by me, built with AI assistance (Muse). I defined the problem, the audience and what I wanted to learn; decided the cuts, the memory cost-benefit criterion and the tone of the texts; tested on my own device and sent back whatever did not work. The AI assembled, configured, wrote and ran boot tests under my direction and review.
 
 Knowing how to direct an AI — define the problem, give the right context, notice when an answer looks pretty but is wrong, keep the final decision — is part of what this project demonstrates.
 
