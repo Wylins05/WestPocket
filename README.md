@@ -25,7 +25,6 @@ Super Quests: 20 free pillars in 4 chapters — First Steps, Main Mods, Secondar
 
 ## Design decisions
 
-- **No Mekanism.** Excellent mod, but it eats memory the target audience does not have. RAM was reserved for the core mods.
 - **Productive Bees as the renewable-resource system**, instead of heavier or duplicated alternatives. Replacing it with Mystical Agriculture was evaluated and rejected: it would break existing worlds and the pack's identity.
 - **Cost-benefit cuts:** heavy or redundant mods out; light useful ones in — OpenBlocks Elevator, Better Search (search items in Portuguese, even with typos), TrashSlot, Mouse Tweaks.
 - **Base migration before publishing:** born on Forge 1.20.1, migrated to NeoForge 1.21.1 with the same mods. Less raw FPS, much more stability on device.
