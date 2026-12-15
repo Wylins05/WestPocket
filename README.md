@@ -13,15 +13,15 @@ Tech mods like AE2, RFTools and Draconic Evolution are heavy and poorly explaine
 
 WestPocket is a light tech pack built by cost-benefit: anything heavy that delivers little was left out.
 
-- **54 mods** (v1.1), core mods: **Applied Energistics 2**, **RFTools**, **Draconic Evolution** and **Productive Bees**, plus Easy Villagers.
+- **56 mods**, core mods: **Applied Energistics 2**, **RFTools**, **Draconic Evolution** and **Productive Bees**, plus Easy Villagers.
 - Free-form learning with the AE2 guide, JEI and Better Search, plus Super Quests as a free map of pillars.
-- Performance stack tuned for weak hardware: Embeddium, Lithium, FerriteCore, ModernFix, BadOptimizations, Entity Culling and friends. Render distance 2 by default; raise it if your device can.
+- Performance stack tuned for weak hardware: Embeddium, Lithium, FerriteCore, ModernFix, AllTheLeaks, BadOptimizations, Entity Culling and friends. Render distance 2 by default; raise it if your device can.
 - Optional MJLauncher button layout (`wpc.json`) included in the pack, with manual import instructions.
 - Bilingual CurseForge page (English first, full Portuguese), MIT license for my curation/configs/layout, third-party launcher distribution allowed — because that search is where weak-device players actually are.
 
 ## Super Quests
 
-Super Quests: 20 free pillars in 4 chapters — First Steps, Main Mods, Secondary Mods and End Game — with strong rewards and no locked progression. Pick any pillar, in any order: the pack stays free-form, the quests are just a map.
+Super Quests: 21 free pillars in 4 chapters — First Steps, Main Mods, Secondary Mods and End Game — with strong rewards and no locked progression. Pick any pillar, in any order: the pack stays free-form, the quests are just a map.
 
 ## Design decisions
 
