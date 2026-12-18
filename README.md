@@ -13,7 +13,7 @@ Tech mods like AE2, RFTools and Draconic Evolution are heavy and poorly explaine
 
 WestPocket is a light tech pack built by cost-benefit: anything heavy that delivers little was left out.
 
-- **56 mods**, core mods: **Applied Energistics 2**, **RFTools**, **Draconic Evolution** and **Productive Bees**, plus Easy Villagers.
+- **58 mods**, core mods: **Applied Energistics 2**, **RFTools**, **Draconic Evolution** and **Productive Bees**, plus Easy Villagers.
 - Free-form learning with the AE2 guide, JEI and Better Search, plus Super Quests as a free map of pillars.
 - Performance stack tuned for weak hardware: Embeddium, Lithium, FerriteCore, ModernFix, AllTheLeaks, BadOptimizations, Entity Culling and friends. Render distance 2 by default; raise it if your device can.
 - Optional MJLauncher button layout (`wpc.json`) included in the pack, with manual import instructions.
@@ -21,7 +21,7 @@ WestPocket is a light tech pack built by cost-benefit: anything heavy that deliv
 
 ## Super Quests
 
-Super Quests: 21 free pillars in 4 chapters — First Steps, Main Mods, Secondary Mods and End Game — with strong rewards and no locked progression. Pick any pillar, in any order: the pack stays free-form, the quests are just a map.
+Super Quests: 27 free pillars in 4 chapters — First Steps, Main Mods, Secondary Mods and End Game — with strong rewards and no locked progression. Pick any pillar, in any order: the pack stays free-form, the quests are just a map.
 
 ## Design decisions
 
@@ -29,6 +29,7 @@ Super Quests: 21 free pillars in 4 chapters — First Steps, Main Mods, Secondar
 - **Cost-benefit cuts:** heavy or redundant mods out; light useful ones in — OpenBlocks Elevator, Better Search (search items in Portuguese, even with typos), TrashSlot, Mouse Tweaks.
 - **Base migration before publishing:** born on Forge 1.20.1, migrated to NeoForge 1.21.1 with the same mods. Less raw FPS, much more stability on device.
 - **Advanced XRay included, clearly labeled** for singleplayer learning (X toggles, Shift+X configures).
+- **Chunk loading has a single owner:** FTB Chunks handles map, claims and force-loading inside a visible budget; other chunk loaders are off, so a weak device never drowns in invisible loaded chunks.
 - **Default keybinds of important mods are never changed.** Players learn them from tutorials; conflicts are resolved on the less important side.
 
 ## Tested on real hardware
