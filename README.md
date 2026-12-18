@@ -27,7 +27,6 @@ Super Quests: 27 free pillars in 4 chapters — First Steps, Main Mods, Secondar
 
 - **Productive Bees as the renewable-resource system**, instead of heavier or duplicated alternatives. Replacing it with Mystical Agriculture was evaluated and rejected: it would break existing worlds and the pack's identity.
 - **Cost-benefit cuts:** heavy or redundant mods out; light useful ones in — OpenBlocks Elevator, Better Search (search items in Portuguese, even with typos), TrashSlot, Mouse Tweaks.
-- **Base migration before publishing:** born on Forge 1.20.1, migrated to NeoForge 1.21.1 with the same mods. Less raw FPS, much more stability on device.
 - **Advanced XRay included, clearly labeled** for singleplayer learning (X toggles, Shift+X configures).
 - **Chunk loading has a single owner:** FTB Chunks handles map, claims and force-loading inside a visible budget; other chunk loaders are off, so a weak device never drowns in invisible loaded chunks.
 - **Default keybinds of important mods are never changed.** Players learn them from tutorials; conflicts are resolved on the less important side.
