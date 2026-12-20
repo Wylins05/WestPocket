@@ -12,9 +12,17 @@ body:
       label: Where do you play?
       options: [PC, Phone launcher]
     validations: {required: true}
-  - type: input
+  - type: dropdown
     id: ram
-    attributes: {label: RAM allocated (MB), placeholder: "1248"}
+    attributes:
+      label: RAM allocated
+      options:
+        - Less than 1248 MB
+        - 1248 MB (recommended)
+        - 1304 MB
+        - 1536 MB
+        - 2048 MB
+        - More than 2048 MB
     validations: {required: true}
   - type: textarea
     id: what
