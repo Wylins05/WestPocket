@@ -1,0 +1,25 @@
+name: Bug report
+description: Crash, lag or something not working
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes: {label: WestPocket version, placeholder: "1.2"}
+    validations: {required: true}
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Where do you play?
+      options: [PC, Phone launcher]
+    validations: {required: true}
+  - type: input
+    id: ram
+    attributes: {label: RAM allocated (MB), placeholder: "1248"}
+    validations: {required: true}
+  - type: textarea
+    id: what
+    attributes: {label: What happened?}
+    validations: {required: true}
+  - type: textarea
+    id: log
+    attributes: {label: Crash log (paste or attach, if any)}

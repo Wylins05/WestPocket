@@ -1,0 +1,11 @@
+name: Suggestion
+description: Mod, quest or config idea
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes: {label: Your idea}
+    validations: {required: true}
+  - type: textarea
+    id: why
+    attributes: {label: Why would it help weak devices?}

@@ -1,7 +1,9 @@
 # WestPocket
 
+![Minecraft 1.21.1](https://img.shields.io/badge/Minecraft-1.21.1-green) ![NeoForge](https://img.shields.io/badge/Loader-NeoForge-orange) ![58 mods](https://img.shields.io/badge/Mods-58-blue) ![27 quests](https://img.shields.io/badge/Quests-27-purple) [![Download on CurseForge](https://img.shields.io/badge/Download-CurseForge-f16436)](https://www.curseforge.com/minecraft/modpacks/westpocket)
+
 **Light tech Minecraft modpack for weak devices and potato PCs.**
-Published on [CurseForge](https://www.curseforge.com/minecraft/modpacks/westpocket) — Minecraft 1.21.1, NeoForge, Java 21, 1,304 MB RAM minimum recommended.
+Published on [CurseForge](https://www.curseforge.com/minecraft/modpacks/westpocket) — Minecraft 1.21.1, NeoForge, Java 21, 1,248 MB RAM minimum recommended.
 
 Welcome to WestPocket. Time to study!
 
@@ -33,7 +35,7 @@ Super Quests: 27 free pillars in 4 chapters — First Steps, Main Mods, Secondar
 
 ## Tested on real hardware
 
-Tested on a Snapdragon 480+ phone with 4 GB RAM across many versions: clean boot at **1,304 MB RAM allocated**, no crash, no OS kill, around **30 stable FPS** on the NeoForge base.
+Tested on a Snapdragon 480+ phone with 4 GB RAM across many versions: clean boot at **1,248 MB RAM allocated**, no crash, no OS kill, around **30 stable FPS** on the NeoForge base.
 
 ## My role
 
