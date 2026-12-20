@@ -22,4 +22,4 @@ body:
     validations: {required: true}
   - type: textarea
     id: log
-    attributes: {label: Crash log (paste or attach, if any)}
+    attributes: {label: "Crash log (paste or attach, if any)"}
