@@ -1,6 +1,6 @@
 # WestPocket
 
-![Minecraft 1.21.1](https://img.shields.io/badge/Minecraft-1.21.1-green) ![NeoForge](https://img.shields.io/badge/Loader-NeoForge-orange) ![59 mods](https://img.shields.io/badge/Mods-59-blue) ![27 quests](https://img.shields.io/badge/Quests-27-purple) [![Download on CurseForge](https://img.shields.io/badge/Download-CurseForge-f16436)](https://www.curseforge.com/minecraft/modpacks/westpocket)
+![Minecraft 1.21.1](https://img.shields.io/badge/Minecraft-1.21.1-green) ![NeoForge](https://img.shields.io/badge/Loader-NeoForge-orange) ![60 mods](https://img.shields.io/badge/Mods-60-blue) ![27 quests](https://img.shields.io/badge/Quests-27-purple) [![Download on CurseForge](https://img.shields.io/badge/Download-CurseForge-f16436)](https://www.curseforge.com/minecraft/modpacks/westpocket)
 
 **Light tech Minecraft modpack for weak devices and potato PCs.**
 Published on [CurseForge](https://www.curseforge.com/minecraft/modpacks/westpocket) — Minecraft 1.21.1, NeoForge, Java 21, 1,248 MB RAM minimum recommended.
@@ -15,10 +15,10 @@ Tech mods like AE2, RFTools and Draconic Evolution are heavy and poorly explaine
 
 WestPocket is a light tech pack built by cost-benefit: anything heavy that delivers little was left out.
 
-- **59 mods**, core mods: **Applied Energistics 2**, **RFTools**, **Draconic Evolution** and **Productive Bees**, plus Easy Villagers.
+- **60 mods**, core mods: **Applied Energistics 2**, **RFTools**, **Draconic Evolution** and **Productive Bees**, plus Easy Villagers.
 - Free-form learning with the AE2 guide, JEI and Better Search, plus Super Quests as a free map of pillars.
 - Performance stack tuned for weak hardware: Embeddium, Lithium, FerriteCore, ModernFix, AllTheLeaks, BadOptimizations, Entity Culling and friends. Render distance 2 by default; raise it if your device can.
-- Optional MJLauncher button layout (`wpc-1.3.json`) included in the pack, with manual import instructions.
+- Optional MJLauncher button layout (`wpc-1.3.1.json`) included in the pack, with manual import instructions.
 - Bilingual CurseForge page (English first, full Portuguese), MIT license for my curation/configs/layout, third-party launcher distribution allowed — because that search is where weak-device players actually are.
 
 ## Super Quests
@@ -45,7 +45,7 @@ Knowing how to direct an AI — define the problem, give the right context, noti
 
 ## Controls
 
-Optional MJLauncher button layout (`wpc-1.3.json`) is included in the pack. To use it: copy `wpc-1.3.json` from the instance `westpocket` folder into the MJLauncher `controlmap` folder first — loading alone does not work if the file is not there — then go to Settings > Control customization > Edit custom controls > gear > Load and select `wpc-1.3.json`. On a different screen size, drag buttons in the editor to adjust. On PC, nothing to install: default keybinds of the important mods are kept as-is.
+Optional MJLauncher button layout (`wpc-1.3.1.json`) is included in the pack. To use it: copy `wpc-1.3.1.json` from the instance `westpocket` folder into the MJLauncher `controlmap` folder first — loading alone does not work if the file is not there — then go to Settings > Control customization > Edit custom controls > gear > Load and select `wpc-1.3.1.json`. On a different screen size, drag buttons in the editor to adjust. On PC, nothing to install: default keybinds of the important mods are kept as-is.
 
 ## License
 
