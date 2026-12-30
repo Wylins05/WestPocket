@@ -38,12 +38,6 @@ WestPocket is a light tech pack built by cost-benefit: anything heavy that deliv
 
 Tested on a Snapdragon 480+ phone with 4 GB RAM across many versions: clean boot at **1,248 MB RAM allocated**, no crash, no OS kill, playable at render distance 2 on the NeoForge base.
 
-## My role
-
-Directed by me, built with AI assistance (Muse). I defined the problem, the audience and what I wanted to learn; decided the cuts, the memory cost-benefit criterion and the tone of the texts; tested on my own device and sent back whatever did not work. The AI assembled, configured, wrote and ran boot tests under my direction and review.
-
-Knowing how to direct an AI — define the problem, give the right context, notice when an answer looks pretty but is wrong, keep the final decision — is part of what this project demonstrates.
-
 ## Controls
 
 The MJLauncher button layout (`wpc-1.5.json`) is included in the pack. To use it: copy `wpc-1.5.json` from the instance `westpocket` folder into the MJLauncher `controlmap` folder first — loading alone does not work if the file is not there — then go to Settings > Control customization > Edit custom controls > gear > Load and select `wpc-1.5.json`. On a different screen size, drag buttons in the editor to adjust. On PC, nothing to install: default keybinds of the important mods are kept as-is.
