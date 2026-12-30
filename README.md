@@ -16,10 +16,10 @@ Tech mods like AE2, RFTools and Draconic Evolution are heavy and poorly explaine
 WestPocket is a light tech pack built by cost-benefit: anything heavy that delivers little was left out.
 
 - **59 mods**, core mods: **Applied Energistics 2**, **RFTools**, **Draconic Evolution**, **Productive Bees** and **PocketAge**, plus Easy Villagers.
-- Waystones for travel, plus Explorer's Compass and Nature's Compass to find structures and biomes with a target instead of generating chunks at random.
+- Waystones for travel, plus Explorer's Compass and Nature's Compass to find structures and biomes directly.
 - Free-form learning with the AE2 guide, JEI and Better Search, plus 45 quests that teach the pack by function.
 - Performance stack tuned for weak hardware: Embeddium, Lithium, FerriteCore, ModernFix, AllTheLeaks, BadOptimizations, Entity Culling and friends. Render distance 2 by default; raise it if your device can.
-- Optional MJLauncher button layout (`wpc-1.5.json`) included in the pack, with manual import instructions.
+- MJLauncher button layout (`wpc-1.5.json`) included in the pack, with manual import instructions.
 - MIT license for my curation/configs/layout, third-party launcher distribution allowed — because that search is where weak-device players actually are.
 
 ## Quests
@@ -28,7 +28,7 @@ WestPocket is a light tech pack built by cost-benefit: anything heavy that deliv
 
 ## Design decisions
 
-- **Productive Bees as the renewable-resource system**, instead of heavier or duplicated alternatives. Replacing it with Mystical Agriculture was evaluated and rejected: it would break existing worlds and the pack's identity.
+- **Productive Bees as the renewable-resource system**, instead of heavier or duplicated alternatives.
 - **Cost-benefit cuts:** heavy or redundant mods out; light useful ones in — OpenBlocks Elevator, Better Search (search items in Portuguese, even with typos), TrashSlot, Mouse Tweaks.
 - **Advanced XRay included, clearly labeled** for singleplayer learning (X toggles, Shift+X configures).
 - **Chunk loading has a single owner:** FTB Chunks handles map, claims and force-loading inside a visible budget; other chunk loaders are off, so a weak device never drowns in invisible loaded chunks.
@@ -36,7 +36,7 @@ WestPocket is a light tech pack built by cost-benefit: anything heavy that deliv
 
 ## Tested on real hardware
 
-Tested on a Snapdragon 480+ phone with 4 GB RAM across many versions: clean boot at **1,248 MB RAM allocated**, no crash, no OS kill, around **30 stable FPS** on the NeoForge base.
+Tested on a Snapdragon 480+ phone with 4 GB RAM across many versions: clean boot at **1,248 MB RAM allocated**, no crash, no OS kill, playable at render distance 2 on the NeoForge base.
 
 ## My role
 
@@ -46,7 +46,7 @@ Knowing how to direct an AI — define the problem, give the right context, noti
 
 ## Controls
 
-Optional MJLauncher button layout (`wpc-1.5.json`) is included in the pack. To use it: copy `wpc-1.5.json` from the instance `westpocket` folder into the MJLauncher `controlmap` folder first — loading alone does not work if the file is not there — then go to Settings > Control customization > Edit custom controls > gear > Load and select `wpc-1.5.json`. On a different screen size, drag buttons in the editor to adjust. On PC, nothing to install: default keybinds of the important mods are kept as-is.
+The MJLauncher button layout (`wpc-1.5.json`) is included in the pack. To use it: copy `wpc-1.5.json` from the instance `westpocket` folder into the MJLauncher `controlmap` folder first — loading alone does not work if the file is not there — then go to Settings > Control customization > Edit custom controls > gear > Load and select `wpc-1.5.json`. On a different screen size, drag buttons in the editor to adjust. On PC, nothing to install: default keybinds of the important mods are kept as-is.
 
 ## License
 
