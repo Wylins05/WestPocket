@@ -1,6 +1,6 @@
 # WestPocket
 
-![Minecraft 1.21.1](https://img.shields.io/badge/Minecraft-1.21.1-green) ![NeoForge](https://img.shields.io/badge/Loader-NeoForge-orange) ![63 mods](https://img.shields.io/badge/Mods-63-blue) ![29 quests](https://img.shields.io/badge/Quests-29-purple) [![Download on CurseForge](https://img.shields.io/badge/Download-CurseForge-f16436)](https://www.curseforge.com/minecraft/modpacks/westpocket)
+![Minecraft 1.21.1](https://img.shields.io/badge/Minecraft-1.21.1-green) ![NeoForge](https://img.shields.io/badge/Loader-NeoForge-orange) ![63 mods](https://img.shields.io/badge/Mods-63-blue) ![29 quests](https://img.shields.io/badge/Quests-29-purple) [![Download on CurseForge](https://img.shields.io/badge/Download-CurseForge-f16436)](https://www.curseforge.com/minecraft/modpacks/westpocket) [![Ko-fi](https://img.shields.io/badge/Ko--fi-wylins05-ff5e5b)](https://ko-fi.com/wylins05)
 
 **Light tech Minecraft modpack for weak devices and potato PCs.**
 Published on [CurseForge](https://www.curseforge.com/minecraft/modpacks/westpocket) — Minecraft 1.21.1, NeoForge, Java 21, 1,248 MB RAM minimum recommended.
