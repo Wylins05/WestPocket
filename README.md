@@ -9,18 +9,18 @@ Welcome to WestPocket. Time to study!
 
 ## The problem
 
-Tech mods like AE2, RFTools and Draconic Evolution are heavy and poorly explained for beginners. The packs that teach them usually demand a strong PC and a wiki open on the side. Players on weak devices — a phone with a launcher, an entry-level PC — are left out, and newcomers stall on the first machine.
+Tech mods like AE2, RFTools Base and Builder and Draconic Evolution are heavy and poorly explained for beginners. The packs that teach them usually demand a strong PC and a wiki open on the side. Players on weak devices — a phone with a launcher, an entry-level PC — are left out, and newcomers stall on the first machine.
 
 ## The solution
 
 WestPocket is a light tech pack built by cost-benefit: anything heavy that delivers little was left out.
 
-- **59 mods**, core mods: **Applied Energistics 2**, **RFTools**, **Draconic Evolution**, **Productive Bees** and **PocketAge**, plus Easy Villagers.
+- **59 mods**, core mods: **Applied Energistics 2**, **RFTools Base and Builder**, **Draconic Evolution**, **Productive Bees** and **PocketAge**, plus Easy Villagers.
 - Waystones for travel, plus Explorer's Compass and Nature's Compass to find structures and biomes directly.
 - Free-form learning with the AE2 guide, JEI and Better Search, plus 45 quests that teach the pack by function.
 - Performance stack tuned for weak hardware: Embeddium, Lithium, FerriteCore, ModernFix, AllTheLeaks, BadOptimizations, Entity Culling and friends. Render distance 2 by default; raise it if your device can.
 - MJLauncher button layout (`wpc-1.5.json`) included in the pack, with manual import instructions.
-- MIT license for my curation/configs/layout, third-party launcher distribution allowed — because that search is where weak-device players actually are.
+- MIT license for my curation, configs and layout. Mod jars are not redistributed; launchers download them from CurseForge.
 
 ## Quests
 
@@ -31,8 +31,8 @@ WestPocket is a light tech pack built by cost-benefit: anything heavy that deliv
 - **Productive Bees as the renewable-resource system**, instead of heavier or duplicated alternatives.
 - **Cost-benefit cuts:** heavy or redundant mods out; light useful ones in — OpenBlocks Elevator, Better Search (search items in Portuguese, even with typos), TrashSlot, Mouse Tweaks.
 - **Advanced XRay included, clearly labeled** for singleplayer learning (X toggles, Shift+X configures).
-- **Chunk loading has a single owner:** FTB Chunks handles map, claims and force-loading inside a visible budget; other chunk loaders are off, so a weak device never drowns in invisible loaded chunks.
-- **Default keybinds of important mods are never changed.** Players learn them from tutorials; conflicts are resolved on the less important side.
+- **Chunk loading has a single owner:** FTB Chunks handles map, claims and force-loading inside a visible budget; no other chunk loader is included, so a weak device never drowns in invisible loaded chunks.
+- **Default keybinds of important mods are kept.** Players learn them from tutorials; when two keys collide, the less important side moves.
 
 ## Tested on real hardware
 
@@ -40,7 +40,7 @@ Tested on a Snapdragon 480+ phone with 4 GB RAM across many versions: clean boot
 
 ## Controls
 
-The MJLauncher button layout (`wpc-1.5.json`) is included in the pack. To use it: copy `wpc-1.5.json` from the instance `westpocket` folder into the MJLauncher `controlmap` folder first — loading alone does not work if the file is not there — then go to Settings > Control customization > Edit custom controls > gear > Load and select `wpc-1.5.json`. On a different screen size, drag buttons in the editor to adjust. On PC, nothing to install: default keybinds of the important mods are kept as-is.
+The MJLauncher button layout (`wpc-1.5.json`) is included in the pack. To use it: copy `wpc-1.5.json` from the instance `westpocket` folder into the MJLauncher `controlmap` folder first — loading alone does not work if the file is not there — then go to Settings > Control customization > Edit custom controls > gear > Load and select `wpc-1.5.json`. On a different screen size, drag buttons in the editor to adjust. On PC, nothing to install: default keybinds of the important mods are kept as-is. U opens the FTB Chunks map in the world; inside an inventory, U is JEI "show uses".
 
 ## License
 
